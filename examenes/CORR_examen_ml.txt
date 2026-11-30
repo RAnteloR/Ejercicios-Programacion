@@ -1,0 +1,74 @@
+CORRECCIÓN DEL EXAMEN examen_ml.txt
+============================================================
+
+1.- ¿Qué es el Recall en aprendizaje automático?
+
+RESPUESTA DEL ALUMNO:
+El Recall es una métrica de clasificación.
+
+CORRECCIÓN:
+| Criterio | Puntos | Justificación |
+|---|---|---|
+| Corrección técnica | 2.0 / 5 | Aunque la afirmación es correcta, la respuesta es una sola frase muy vaga e incompleta que se limita al máximo permitido por penalización. |
+| Precisión del vocabulario | 0.5 / 2 | Utiliza el concepto "métrica de clasificación", pero no emplea términos clave esenciales como verdaderos positivos, falsos negativos o sensibilidad. |
+| Ejemplo o aplicación | 0.0 / 2 | No incluye ningún ejemplo práctico ni contexto de aplicación de la métrica. |
+| Claridad | 1.0 / 1 | La frase se entiende perfectamente a la primera y no presenta ambigüedades. |
+
+**Nota final: 3.5/10**
+
+### Feedback para el alumno
+
+- **Lo que has hecho bien:** Has identificado correctamente la naturaleza del *Recall* al clasificarlo como una métrica dentro del aprendizaje automático.
+- **Lo que debes mejorar:** Debes profundizar en la definición explicando qué mide exactamente (la proporción de casos positivos reales identificados correctamente sobre la suma de verdaderos positivos y falsos negativos) e incluir un ejemplo práctico para demostrar tu comprensión.
+
+------------------------------------------------------------
+
+2.- ¿Qué es el sobreajuste (overfitting)?
+
+RESPUESTA DEL ALUMNO:
+Es cuando el modelo aprende tan bien los datos de entrenamiento, incluido el ruido, que luego generaliza mal con datos nuevos.
+Por ejemplo, un árbol de decisión muy profundo que acierta el 100% en entrenamiento pero solo el 70% en validación.
+
+CORRECCIÓN:
+| Criterio | Puntos | Justificación |
+|---|---|---|
+| Corrección técnica | 5.0 | La definición del concepto de sobreajuste es impecable, explicando adecuadamente la memorización del ruido y la falta de generalización. |
+| Precisión del vocabulario | 2.0 | Utiliza de forma precisa y correcta términos técnicos como datos de entrenamiento, validación, generalización y ruido. |
+| Ejemplo o aplicación | 2.0 | Proporciona un ejemplo cuantitativo y representativo mediante un árbol de decisión profundo comparando métricas de entrenamiento y validación. |
+| Claridad | 1.0 | La redacción es perfectamente clara, directa y se entiende a la primera sin dar lugar a ambigüedades. |
+
+**Nota final: 10.0/10**
+
+### Feedback para el alumno
+- **Aspecto bien realizado:** Has explicado con gran exactitud el concepto de sobreajuste y has utilizado un ejemplo concreto con métricas (100% en entrenamiento vs. 70% en validación) que ilustra perfectamente el problema.
+- **Punto a mejorar:** Para hacer la respuesta aún más completa en un contexto profesional o de examen amplio, podrías añadir brevemente alguna técnica habitual para prevenir el sobreajuste (como la poda de árboles, la regularización o el uso de más datos).
+
+------------------------------------------------------------
+
+3.- ¿Para qué sirve dividir los datos en entrenamiento y validación?
+
+RESPUESTA DEL ALUMNO:
+Para tener más datos.
+
+CORRECCIÓN:
+### Corrección con rúbrica
+
+| Criterio | Puntos | Justificación |
+|---|---|---|
+| Corrección técnica | 0.0 / 5.0 | La respuesta es conceptualmente errónea: dividir los datos en dos conjuntos no aumenta la cantidad total de datos disponibles, sino que los separa. |
+| Precisión del vocabulario | 0.0 / 2.0 | No se emplean los términos técnicos adecuados (como sobreajuste, generalización o evaluación). |
+| Ejemplo o aplicación | 0.0 / 2.0 | No se aporta ningún ejemplo ni aplicación que ilustre el uso de los conjuntos de datos. |
+| Claridad | 0.0 / 1.0 | La respuesta es demasiado vaga e incompleta para explicar el propósito del proceso. |
+
+**Nota final: 0.0/10**
+
+---
+
+### Feedback para el alumno
+
+- **Lo que has hecho bien:** Has intentado responder a la pregunta sintetizando en una frase directa.
+- **Lo que debes mejorar:** Debes repasar el concepto de división de datos (*train/validation split*). Recuerda que dividir el conjunto de datos sirve para evaluar si el modelo generaliza bien con datos que no ha visto durante el entrenamiento y evitar el sobreajuste (*overfitting*), no para aumentar la cantidad de datos.
+
+------------------------------------------------------------
+
+NOTA MEDIA DEL EXAMEN: 4.50 / 10

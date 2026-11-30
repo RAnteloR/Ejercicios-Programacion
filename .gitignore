@@ -1,0 +1,22 @@
+# Secretos (el .env.example sí se sube)
+.env
+!.env.example
+
+# Entorno virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Sistema / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Claude Code (configuración local)
+.claude/settings.local.json
