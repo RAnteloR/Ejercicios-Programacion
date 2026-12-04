@@ -22,6 +22,17 @@ Cuadernos de Jupyter realizados en clase por Raúl Antelo Ramírez, ordenados de
 - `skills/rubrica-fp/`: skill usada en el ejercicio 8 (`SKILL.md` con las instrucciones y `rubrica.md` con los criterios).
 - `examenes/`: examen de ejemplo (`examen_ml.txt`) y su corrección (`CORR_examen_ml.txt`).
 
+## Instalación
+
+Se necesita **Python 3.12** (TensorFlow no está disponible para Python 3.14) y conexión a internet, porque varios cuadernos descargan los datos.
+
+```bash
+python3.12 -m venv .venv
+source .venv/bin/activate        # En Windows: py -3.12 -m venv .venv  y  .venv\Scripts\activate
+pip install -r requirements.txt
+jupyter lab
+```
+
 ## Configuración
 
 El ejercicio 8 necesita una clave de Gemini. Copia `.env.example` a `.env` y rellena los valores (`GOOGLE_API_KEY`, y opcionalmente `GEMINI_BASE_URL`).

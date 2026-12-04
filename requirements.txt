@@ -1,0 +1,19 @@
+# Python 3.12 (TensorFlow no está disponible para Python 3.14)
+
+# Jupyter
+jupyterlab==4.6.7
+ipykernel==7.4.0
+
+# Datos, gráficas y machine learning
+numpy==2.5.5
+pandas==3.1.1
+matplotlib==3.11.2
+scikit-learn==1.9.1
+tensorflow==2.21.0
+kagglehub==1.0.3
+
+# Cuaderno 8 (agente con LangGraph + Gemini)
+langgraph==1.2.24
+langchain-core==1.8.5
+langchain-google-genai==4.5.3
+python-dotenv==1.2.4
